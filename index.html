@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="FENG GAN TOMMY 個人作品集，展示海外社媒工作經驗、專業能力、科技應用與職涯反思。" name="description"/>
+<title>FENG GAN TOMMY｜個人作品集</title>
+<style>
+:root{
+  --plum:#24152F;
+  --plum-2:#382448;
+  --cream:#F7F2E9;
+  --paper:#FFFDF8;
+  --lime:#D7F45B;
+  --coral:#FF705E;
+  --lav:#EDE4F3;
+  --lav-2:#E2D5EC;
+  --ink:#24152F;
+  --muted:#61566A;
+  --line:#D9D0C6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:SimSun, "Songti TC", "Noto Serif TC", serif;line-height:1.72}
+a{color:#684080;text-decoration-thickness:1.5px;text-underline-offset:3px}
+a:hover{color:#D94E42}
+nav{position:sticky;top:0;z-index:20;background:var(--plum);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:14px max(5vw,20px);gap:20px;border-bottom:3px solid var(--lime)}
+.brand{font-weight:900;letter-spacing:.07em;text-decoration:none;color:var(--paper)}
+.navlinks{display:flex;gap:18px;flex-wrap:wrap}
+.navlinks a{font-size:12pt;text-decoration:none;color:#F4EDF6;letter-spacing:.02em;white-space:nowrap}
+.navlinks a:hover{color:var(--lime)}
+section{padding:78px max(6vw,22px);scroll-margin-top:76px}
+#home.hero{background:var(--plum);color:var(--paper);min-height:76vh;display:grid;grid-template-columns:1fr;align-items:center;gap:0;padding-top:70px;position:relative;overflow:hidden}
+#home .hero-copy{width:100%;max-width:1120px;margin:0 auto}
+#home .stats{max-width:900px}
+#home .kicker{color:var(--lime);text-transform:uppercase;letter-spacing:.16em;font-size:12pt;font-weight:800}
+#home h1{font-size:12pt;line-height:.92;letter-spacing:-.07em;margin:20px 0;color:var(--paper)}
+#home h1 span{color:var(--lime)}
+#home p{max-width:680px;color:#F5EEF7;font-size:12pt}
+.pill{display:inline-block;border:1px solid #A996B5;border-radius:99px;padding:7px 13px;margin:5px 5px 0 0;font-size:12pt;color:var(--paper);background:rgba(255,255,255,.035)}
+.pill:hover{border-color:var(--lime);color:var(--lime)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:35px}
+.stat{background:#382448;border:1px solid rgba(215,244,91,.18);border-radius:16px;padding:18px}
+.stat b{font-size:12pt;color:var(--lime);display:block;line-height:1.2}
+.stat span{font-size:12pt;color:#F5EEF7}
+#about{background:var(--cream)}
+#experience{background:#EEE7F1}
+#skills{background:var(--paper)}
+#research{background:var(--plum)!important;color:var(--cream)!important}
+#workplace{background:#EEE7F1}
+#reflection{background:#F4EFE7}
+#references{background:var(--lav)}
+h2{font-size:12pt;line-height:1.12;letter-spacing:-.045em;margin:0 0 20px;color:var(--plum)}
+h3{font-size:12pt;line-height:1.35;margin:0 0 10px;color:var(--plum)}
+.lead{font-size:12pt;max-width:900px;color:#4E4356}
+.eyebrow{font-size:12pt;letter-spacing:.13em;text-transform:uppercase;font-weight:850;color:#76518A;margin-bottom:13px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}
+.card{background:var(--paper);color:var(--ink);border-radius:20px;padding:26px;border:1px solid var(--line);box-shadow:0 10px 26px rgba(36,21,47,.045)}
+.card h3,.card p,.card li{color:var(--ink)}
+.card.dark{background:var(--plum);color:var(--paper);border:1px solid #493455}
+.card.dark h3,.card.dark p,.card.dark li{color:var(--paper)}
+.card.mint{background:var(--lime);color:var(--plum);border-color:#B7D43D}
+.card.mint h3,.card.mint p,.card.mint li{color:var(--plum)}
+.card.coral{background:#FFE0D6;color:#48251F;border-color:#F4B9A9}
+.card.coral h3,.card.coral p,.card.coral li{color:#48251F}
+.card.lav{background:#E5D9F0;color:#30203C;border-color:#CBB8DD}
+.card.lav h3,.card.lav p,.card.lav li{color:#30203C}
+.big{font-size:12pt;line-height:1;font-weight:900;letter-spacing:-.06em;color:var(--plum)}
+.tag{font-size:12pt;text-transform:uppercase;letter-spacing:.09em;font-weight:850;color:#75508C}
+.timeline{border-left:2px solid #B39BC2;padding-left:24px;margin:28px 0}
+.event{position:relative;margin:0 0 28px}
+.event:before{content:"";position:absolute;left:-32px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--coral);border:3px solid var(--cream)}
+ul{padding-left:22px}
+li{margin:7px 0}
+.bar{height:12px;background:#DDD4E1;border-radius:20px;overflow:hidden;margin:8px 0 18px}
+.bar i{display:block;height:100%;background:var(--coral);border-radius:20px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:25px 0}
+.step{background:var(--paper);color:var(--plum);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;font-weight:700}
+.step span{display:block;font-size:12pt;color:var(--muted);font-weight:400;margin-top:5px}
+.note{background:#F0F7C9;border-left:4px solid #A6C62D;padding:15px 18px;border-radius:8px;margin:18px 0;color:#29320F}
+.note p,.note b{color:#29320F}
+.source{font-size:12pt;color:#62586A}
+.footer{background:var(--plum);color:#F5EEF7;padding:35px 6vw;font-size:12pt;border-top:4px solid var(--lime)}
+table{width:100%;border-collapse:collapse;background:var(--paper);color:var(--ink);border-radius:12px;overflow:hidden;margin:20px 0;border:1px solid var(--line);box-shadow:0 8px 22px rgba(36,21,47,.04)}
+th,td{text-align:left;padding:13px;border-bottom:1px solid #E6DED5;vertical-align:top;color:var(--ink)}
+th{background:#382448;color:var(--paper);font-size:12pt}
+td{background:var(--paper);color:var(--ink)}
+tr:nth-child(even) td{background:#F7F2E9}
+#research>h2,#research>h3{color:var(--lime)!important}
+#research .card h3{color:var(--plum)!important}
+#research .eyebrow{color:var(--lime)}
+#research .lead,#research>p:not(.source){color:#F5EEF7}
+#research .card{background:var(--paper);color:var(--ink)}
+#research .card h3,#research .card p,#research .card li{color:var(--ink)}
+#research .note{background:#F0F7C9;color:#29320F}
+#research .note p,#research .note b{color:#29320F}
+#research table{background:var(--paper)}
+#research th{background:#382448;color:var(--paper)}
+#research td{background:var(--paper);color:var(--ink)}
+#research tr:nth-child(even) td{background:#F7F2E9}
+#research a{color:var(--lime)}
+#research a:hover{color:var(--coral)}
+@media(max-width:800px){
+  #home.hero{grid-template-columns:1fr;min-height:auto;gap:0}
+  .navlinks{display:flex!important}
+  .grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  section{padding:58px 22px}
+  .stats{gap:7px}
+  .stat{padding:12px}
+  .stat b{font-size:12pt}
+  #home h1{font-size:12pt}
+  table{font-size:12pt}
+  th,td{padding:10px}
+}
+@media print{
+  nav{position:static}
+  #home.hero{min-height:0}
+  section{padding:35px 25px}
+  a{text-decoration:none}
+}
+/* Accessible, always-visible sticky navigation */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:var(--plum);color:var(--paper);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:13px max(4vw,18px);gap:20px;
+  border-bottom:3px solid var(--lime);
+  box-shadow:0 5px 18px rgba(20,10,28,.12);
+}
+.brand{font-weight:900;letter-spacing:.07em;text-decoration:none;color:var(--paper);flex:0 0 auto}
+.navlinks{
+  display:flex!important;align-items:center;justify-content:flex-end;
+  gap:clamp(8px,1.1vw,17px);flex:1;min-width:0;
+  flex-wrap:nowrap;overflow:visible;
+}
+.navlinks>a,.navgroup>summary{
+  display:block;font-size:12pt;
+  text-decoration:none;color:#F4EDF6;letter-spacing:.01em;
+  white-space:nowrap;cursor:pointer;
+}
+.navlinks>a:hover,.navgroup>summary:hover{color:var(--lime)}
+.navgroup{position:relative;flex:0 0 auto;list-style:none}
+.navgroup>summary{list-style:none}
+.navgroup>summary::-webkit-details-marker{display:none}
+.navgroup>summary::after{content:"⌄";margin-left:6px;color:var(--lime)}
+.navdropdown{
+  position:absolute;top:calc(100% + 12px);right:0;z-index:120;
+  min-width:220px;padding:8px;display:flex;flex-direction:column;gap:3px;
+  background:var(--plum-2);border:1px solid #6D587B;border-radius:12px;
+  box-shadow:0 14px 28px rgba(20,10,28,.25);
+}
+.navgroup:not([open]) .navdropdown{display:none}
+.navdropdown a{display:block;padding:9px 11px;border-radius:8px;color:#F4EDF6;text-decoration:none;white-space:nowrap;font-size:12pt}
+.navdropdown a:hover{background:rgba(215,244,91,.12);color:var(--lime)}
+section{scroll-margin-top:104px}
+@media(max-width:1050px){
+  nav{align-items:flex-start;flex-direction:column;gap:8px;padding:12px 18px}
+  .brand{font-size:12pt}
+  .navlinks{
+    width:100%;justify-content:flex-start;flex-wrap:wrap;overflow:visible;
+    gap:7px 15px;padding:2px 0 4px;
+  }
+  .navlinks>a,.navgroup>summary{font-size:12pt}
+  .navgroup{position:relative}
+  .navdropdown{position:static;min-width:0;margin-top:7px;box-shadow:none}
+  section{scroll-margin-top:132px}
+}
+@media(max-width:800px){
+  #home.hero{grid-template-columns:1fr;min-height:auto;gap:0}
+  .navlinks{display:flex!important}
+  .grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  section{padding:58px 22px;scroll-margin-top:150px}
+  .stats{gap:7px}
+  .stat{padding:12px}
+  .stat b{font-size:12pt}
+  #home h1{font-size:12pt}
+  table{font-size:12pt}
+  th,td{padding:10px}
+}
+/* Added portfolio visuals: editable HTML/CSS/SVG */
+.visual-panel{
+  background:var(--paper); color:var(--ink); border:1px solid var(--line);
+  border-radius:20px; padding:clamp(18px,3vw,30px); margin:26px 0;
+  box-shadow:0 10px 26px rgba(36,21,47,.06);
+}
+.visual-panel h3{color:var(--plum)!important;margin:5px 0 8px}
+.visual-panel p{color:#4E4356}
+.visual-kicker{
+  display:inline-block;font-size:12pt;letter-spacing:.12em;font-weight:850;
+  color:#76518A;text-transform:uppercase;margin-bottom:5px
+}
+.workflow-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0 12px
+}
+.workflow-node{
+  background:#F7F2E9;border:1px solid #D9D0C6;border-radius:15px;padding:16px;
+  min-width:0;position:relative
+}
+.workflow-node h4{color:#24152F;font-size:12pt;line-height:1.35;margin:7px 0 12px}
+.workflow-index{
+  display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+  border-radius:50%;background:#24152F;color:#D7F45B;font-weight:850;font-size:12pt
+}
+.workflow-role{
+  display:inline-block;border-radius:99px;padding:3px 9px;font-size:12pt;
+  font-weight:850;letter-spacing:.03em;margin:6px 0 4px
+}
+.workflow-role.ai{background:#24152F;color:#D7F45B}
+.workflow-role.human{background:#E5D9F0;color:#382448}
+.workflow-node p{font-size:12pt;line-height:1.55;margin:3px 0 8px;color:#382F3D}
+.workflow-note{
+  background:#F0F7C9;border-left:4px solid #A6C62D;border-radius:8px;
+  padding:12px 15px;margin-top:16px;color:#29320F;font-size:12pt
+}
+.workflow-note p{color:#29320F;margin:0}
+.ai-use-statement{
+  margin-top:28px;padding:17px 20px;border-left:4px solid #A6C62D;
+  border-radius:10px;background:#F0F7C9;color:#29320F
+}
+.ai-use-statement strong{display:block;color:#29320F;margin-bottom:4px}
+.ai-use-statement p{margin:0;color:#29320F}
+@media(max-width:1000px){.workflow-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){
+  .workflow-grid{grid-template-columns:1fr}
+  .workflow-node{padding:15px}
+  .visual-panel{padding:17px}
+}
+html, body {font-size:12pt; line-height:1.6}
+h1, h2, h3, h4 {line-height:1.35; letter-spacing:normal; font-weight:700}
+#home h1 {line-height:1.35; letter-spacing:normal}
+p, #home p, .workflow-node p {line-height:1.6; margin:0 0 .8em}
+p:last-child {margin-bottom:0}
+.subhead {margin-top:2em}
+nav .navlinks {flex-wrap:wrap; gap:.35rem .9rem}
+nav a, nav summary {line-height:1.4}
+a:focus-visible, summary:focus-visible {outline:2px solid currentColor; outline-offset:3px}
+table {table-layout:fixed}
+th, td {padding:.65em; overflow-wrap:anywhere; vertical-align:top}
+.bibliography {list-style:none; padding:0; max-width:75ch}
+.bibliography li {padding-left:1.5em; text-indent:-1.5em; margin:0 0 .8em; overflow-wrap:anywhere; scroll-margin-top:104px}
+.bibliography li:target {background:var(--paper)}
+@media (max-width:1050px) {nav {position:static} section, .bibliography li {scroll-margin-top:1rem}}
+
+html {scroll-padding-top:var(--nav-height, 7rem)}
+body > nav {position:sticky; top:0; z-index:120}
+section, .bibliography li {scroll-margin-top:12px}
+#home h1 {font-size:clamp(2.6rem,8vw,7.5rem); line-height:1; letter-spacing:-.035em}
+#home .stat b {font-size:clamp(1.55rem,4vw,2.2rem)}
+section > h2 {font-size:clamp(2rem,4.8vw,3.8rem); line-height:1.15}
+h3 {font-size:1.25rem}
+h4, .workflow-node h4 {font-size:1.125rem}
+.eyebrow {font-size:.85rem; font-weight:700}
+#about {background:linear-gradient(145deg,#f7f2e9 50%,#ece0f2)}
+#experience {background:linear-gradient(145deg,#e2d5ec,#eee7f1)}
+#research {background:linear-gradient(150deg,#24152f,#39264b) !important}
+#research .eyebrow {color:var(--lime)}
+#research .card a {color:#684080}
+#research .card a:hover {color:#522765}
+#workplace .wellbeing-grid {grid-template-columns:repeat(3,minmax(0,1fr)); align-items:stretch}
+.review-card .subhead {margin-top:0}
+#reflection > .card {margin-bottom:1.5rem}
+@media (max-width:650px) {
+  #workplace .wellbeing-grid {grid-template-columns:1fr}
+  nav .navdropdown {position:absolute; right:auto; left:0; min-width:max-content}
+}
+
+@supports (grid-template-rows:subgrid) {
+.workflow-node {display:grid; grid-row:span 6; grid-template-rows:subgrid; row-gap:0; align-items:start; justify-items:start}
+}
+#workplace .chapter-panel {padding:clamp(18px,3vw,32px);margin:24px 0;border:1px solid #cbbbd4;border-radius:18px;color:var(--ink)}
+#workplace .chapter-panel h3:first-child {margin-top:0}
+.training-panel {background:#ede4f3}
+.health-panel {background:#fff4df}
+.environment-panel {background:#e4efe8}
+#references .bibliography {font:12pt/2 "Times New Roman",Times,serif;letter-spacing:normal;max-width:85ch}
+#references .bibliography li {margin:0;padding:0 0 0 .5in;text-indent:-.5in;line-height:2}
+.card.mint {background:#f2f5ec;border-color:#d5ddcc;color:#28332a}
+.ai-use-statement {background:#f6f7f2;border-left-color:#a8b69a}
+</style></head><body>
+<nav>
+<a class="brand" href="#home">首頁</a>
+<div class="navlinks"><a href="english.html">English</a>
+<a href="#about">個人介紹</a>
+<a href="#experience">工作經歷</a>
+<a href="#skills">技能與成就</a>
+<a href="#research">專題學習與研究</a>
+<details class="navgroup">
+<summary>工作福祉與學習反思</summary>
+<div class="navdropdown">
+<a href="#workplace">職場福祉與工作設計</a>
+<a href="#reflection">專業反思與未來發展</a>
+</div>
+</details>
+<a href="#references">參考文獻</a>
+</div>
+</nav>
+<section class="hero" id="home">
+<div class="hero-copy"><h1>FENG GAN TOMMY</h1>
+<p>海外社媒 · 中英翻譯 · 新興科技</p>
+<div><span class="pill">海外社媒</span><span class="pill">紅人合作</span><span class="pill">跨文化溝通</span><span class="pill">未來工作</span></div>
+<div class="stats"><div class="stat"><b>1,500+</b><span>篩選及整理的創作者資源</span></div><div class="stat"><b>75+</b><span>協調的內容合作項目</span></div><div class="stat"><b>3,300+</b><span>美國社群成員</span></div></div>
+</div>
+</section>
+<section id="about">
+<div class="eyebrow">01 / 個人簡介</div>
+<h2>個人背景與專業定位</h2>
+
+<p class="lead">我目前在香港修讀研究生課程，具備海外社媒、紅人合作、社群管理及跨文化溝通經驗。英語與翻譯相關的學術背景，讓我能處理多語言內容，並協助品牌與不同地區的受眾建立有效溝通。</p>
+<div class="grid">
+<div class="card mint"><h3>專業方向</h3><p>我把翻譯與受眾研究應用於創作者合作，從篩選帳號到按市場調整邀約內容。</p></div>
+<div class="card"><h3>跨文化溝通</h3><p>廣東話 — 母語<br/>普通話 — 流利<br/>英語 — 流利</p></div></div>
+<h3 class="subhead">教育背景</h3><div class="timeline">
+<div class="event"><h3>香港大學</h3><b>未來勞動力新興科技文學碩士（MA(ETFW)）</b><p>2026 年 9 月至今</p><p class="source">相關學習範疇：新興科技與勞動力發展、人工智能與知識管理及專業發展、數碼領導、資料探勘與趨勢預測、未來工作。</p></div>
+<div class="event"><h3>暨南大學</h3><b>英語翻譯文學碩士</b><p>2023 年 9 月至 2025 年 6 月</p></div>
+<div class="event"><h3>暨南大學</h3><b>英語文學學士</b><p>2019 年 9 月至 2023 年 6 月 · 平均成績 88.4/100 · 班級排名第 1</p></div></div>
+</section>
+<section id="experience">
+<div class="eyebrow">02 / 工作經驗</div>
+<h2>海外社媒與跨文化工作經驗</h2>
+
+<div class="card"><div class="tag">主要工作經驗 · 2026 年 3 月至 8 月</div><h3>海外消費品牌</h3><p><b>海外社媒紅人合作與社群管理</b></p>
+<ul><li>負責 YouTube、Instagram、Facebook 及 Reddit 的海外創作者合作。</li><li>篩選超過 1,500 名國際創作者並維護相關資料，評估受眾契合度、內容相關性、帳號品質及觸及表現。</li><li>獨立協調超過 75 項產品評測及內容合作，從初步聯繫跟進至發布，並與創作者、物流、客服及內部團隊協作。</li><li>跟進分潤及付費合作，協助管理 Facebook、Instagram 和 YouTube 社群，其中美國社群有超過 3,300 名成員。</li></ul></div>
+<div class="grid"><div class="card"><div class="tag">2024 年 9 月至 2025 年 1 月</div><h3>上海譯國譯民翻譯服務有限公司</h3><b>翻譯專員</b><p>完成中英翻譯項目，內容涵蓋品牌宣傳、出版、技術及工程材料，並負責術語研究與跨領域內容分析。</p></div>
+<div class="card"><div class="tag">2022 年 9 月至 2023 年 6 月</div><h3>出海筆記</h3><b>翻譯專員</b><p>負責產品描述及品牌宣傳內容本地化，維護網站與部落格內容，並支援搜尋引擎優化（SEO）、內容管理及競品研究。</p></div></div>
+</section>
+<section id="skills">
+<div class="eyebrow">03 / 專業能力</div>
+<h2>專業技能與領導成果</h2>
+
+<div class="grid">
+<div class="card"><h3>海外社媒與社群管理</h3><p>紅人／關鍵意見領袖（KOL）合作 · 社群管理 · 內容規劃 · 聯盟合作 · 項目協調</p></div>
+<div class="card coral"><h3>內容與跨文化溝通</h3><p>內容本地化 · 中英翻譯 · 跨文化溝通 · 受眾導向訊息設計</p></div>
+<div class="card lav"><h3>研究與資料分析</h3><p>市場研究 · 競品分析 · 創作者篩選 · 術語研究 · 內容分析</p></div>
+<div class="card dark"><h3>新興科技應用</h3><p>人工智能輔助研究 · 人工智能輔助內容創作 · 智能代理與人機協作</p></div></div>
+<h3 class="subhead">領導經驗與獲獎紀錄</h3><ul><li>帶領超過 100 人的志願者團隊，策劃雙語及社區英語活動，服務超過 500 名參與者。</li><li>獲得優秀公益項目表彰。</li><li>主導跨文化教育項目的研究、提案及簡報，該項目獲評為廣東省重點支持項目。</li><li>獲獎包括廣東省政府獎學金、JNUHelper 優秀團隊負責人及優秀高年級學生導師。</li></ul>
+<h3 class="subhead">跨市場創作者合作的評估方法</h3><p>篩選創作者時，我會查看受眾所在地、創作者如何呈現同類產品，以及觀眾在留言中提出甚麼問題。內容發布後，我會對照合作要求檢視交付成果，並整理受眾的回應，作為下一輪篩選及撰寫合作簡報的參考。</p>
+</section>
+<section id="research">
+<div class="eyebrow">04 / 人工智能與海外社媒工作</div>
+<h2>人工智能對海外社媒工作的影響</h2>
+<p class="lead" style="color:#e4e2e9">以本人過往海外社媒工作經驗為例，分析人工智能對日常工作流程、專業能力與工作責任的影響。</p>
+<div class="card" style="margin-top:28px">
+<h3>4.1 工作任務與專業責任的轉變</h3>
+<p>以篩選海外產品評測創作者為例，逐個帳號抄錄作品連結、整理影片主題及閱讀留言，往往佔去初步研究的時間。我可以把同一時段的公開作品交給 AI，請它按產品類別、示範方式和觀眾常見問題整理比較表，並保留每項觀察的出處。這可減少重複輸入，也讓我能同時比較幾位創作者的產品知識、解說能力和回應觀眾的方式。我的時間可用來細看代表作品，判斷哪位創作者適合這次合作。</p>
+
+</div>
+<h3 class="subhead">4.2 海外社媒紅人合作的工作流程</h3>
+<div class="visual-panel workflow-panel"><h3>擬議的創作者合作 AI Agent 工作流程</h3><div class="workflow-grid"><div class="workflow-node"><span class="workflow-index">01</span><h4>搜尋創作者</h4><span class="workflow-role ai">AI 可協助</span><p>整理公開資料、擴展搜尋關鍵字、建立候選名單</p><span class="workflow-role human">人員負責</span><p>核實資料來源、受眾地區與市場相關性</p></div><div class="workflow-node"><span class="workflow-index">02</span><h4>篩選與評估</h4><span class="workflow-role ai">AI 可協助</span><p>依條件整理帳號特徵、內容主題與互動數據</p><span class="workflow-role human">人員負責</span><p>判斷受眾品質、品牌契合度及內容風險</p></div><div class="workflow-node"><span class="workflow-index">03</span><h4>合作溝通</h4><span class="workflow-role ai">AI 可協助</span><p>草擬邀請、翻譯訊息、整理回覆與跟進提醒</p><span class="workflow-role human">人員負責</span><p>調整語氣、協商條件、建立信任並確認對外承諾</p></div><div class="workflow-node"><span class="workflow-index">04</span><h4>成效分析</h4><span class="workflow-role ai">AI 可協助</span><p>彙整活動數據、比較指標、產出初步摘要</p><span class="workflow-role human">人員負責</span><p>解讀成效原因、決定後續策略及合作方向</p></div></div></div>
+<h3 class="subhead">4.3 海外社媒專業能力需求</h3>
+<p>這項工作需要把合作目標轉化為 AI 能執行、專員也能核查的指令。若目標是尋找能示範安裝步驟的創作者，我會要求工具從指定影片或字幕摘錄相關片段，列明時間點，並標示資料不足的項目。我會抽查原片，確認摘要有否漏掉步驟，再核對不同語言版本的產品用語。若無法取得可靠的受眾地區資料，我會將該欄列為待核實。這些做法要求專員具備指令設計、來源查證及跨語言審核能力。</p>
+<table>
+<thead><tr><th scope="col">核心能力</th><th scope="col">重要性</th></tr></thead>
+<tbody>
+<tr><td>人工智能素養與查證能力</td><td>理解工具限制，辨識錯誤或偏差，並保護個人及商業資料。</td></tr>
+<tr><td>數據分析與問題界定</td><td>找出真正需要解決的問題，選擇合適指標並解讀結果。</td></tr>
+<tr><td>策略思考與專業判斷</td><td>把資料轉化為品牌定位、市場選擇和具體行動。</td></tr>
+<tr><td>跨文化溝通</td><td>理解不同市場的語境、文化差異和消費者期望。</td></tr>
+<tr><td>創意與關係管理</td><td>提出有價值的想法，建立信任並維持長期合作關係。</td></tr>
+</tbody>
+</table><p>招聘時，團隊可請應徵者比較兩個候選帳號並解釋取捨，從中觀察其受眾分析與跨文化判斷能力。入職後，可安排熟悉市場與熟悉工具的同事共同審閱名單，讓不同年資的員工都有機會學習篩選和協商。</p>
+<h3 class="subhead">4.4 人工智能應用的風險與責任</h3>
+<div class="grid">
+<div class="card"><h3>資料準確性</h3><p>人工智能可能產生錯誤資訊，或在資料不足時給出看似合理的答案。重要資訊必須回到可靠來源核實。</p></div>
+<div class="card"><h3>偏見與公平</h3><p>若輸入資料本身不完整或帶有偏差，人工智能的整理和推薦結果也可能受到影響。</p></div>
+<div class="card"><h3>私隱與商業資料</h3><p>紅人聯絡資料、合約、客戶資訊及未公開的海外社媒計劃，不應隨意輸入未經批准的工具。</p></div>
+<div class="card"><h3>獨立審核</h3><p>決定聯繫對象前，逐一核對候選帳號是否符合篩選準則。</p></div>
+</div>
+<h3 class="subhead">4.5 數碼轉型與工作流程重整</h3>
+<p>我建議以一份經確認的合作簡報連接邀約、寄送和審稿。創作者回覆後，AI 可從獲准使用的往來紀錄提取產品型號、內容要求及日期，把未達成共識的項目標為待確認。專員核對原訊息，與創作者確認後才安排寄送。若物流延誤，AI 可提示哪些拍攝日受影響，並在雙方議定新日期後更新提醒。收到作品時，工具再按同一份簡報產生核對清單，由專員審閱作品並統一回覆。如此，每次跟進都能沿用已核實的資料。</p>
+</section>
+<section id="workplace">
+<div class="eyebrow">05 / 職場設計與員工福祉</div>
+<h2>海外社媒團隊的工作環境與員工福祉</h2>
+<div class="chapter-panel environment-panel"><h3 class="subhead">5.1 創作者合作中的工作量與專注時間</h3><p>回顧過往的海外社媒工作，我既要評估創作者的作品，也要跟進產品寄送與內容交付。在創作者合作中，篩選作品需要專注，包裹查詢需要及時回應，審稿則需要多人協作。若三類任務都透過即時訊息分派，員工很難保留完整的審閱時間。AI 可以加快邀約，但每多一宗合作，後續仍有人要跟進寄送和內容。我的設計目標是讓團隊看見這部分工作量，讓經手人有權提出延期或求助。</p></div>
+<div class="chapter-panel training-panel"><h3 class="subhead">5.2 為專注與協作安排空間</h3><p>我建議以一款產品試行。首週由社媒、物流和內容同事共同回顧一次被打斷的審稿，找出哪項查詢必須即時處理。團隊據此在共用日曆預留審閱時段：辦公室提供安靜座位，遠端同事可關閉一般通知；另設共用討論區，集中處理產品資訊或拍攝要求上的分歧。每個時段由一位同事輪流處理急件，主管須相應減少其當日審稿量。</p></div>
+<div class="chapter-panel health-panel"><h3 class="subhead">5.3 讓員工參與工作量決策</h3><p>AI 可按已確認的交件日彙整本週待審內容。主管在分派新邀約前，先讓經手人補充補寄、重拍或複雜修改所需的時間。新人與熟悉當地市場的同事可共同審閱一份作品，再由新人提出自己的判斷。遠端同事可在會前留下意見，主管在會後說明採納了哪些建議。這項安排把學習、求助及參與決策納入正常工時。</p><p><a href="#ref-lane">Lane 等人（2023）</a>調查七個國家製造業及金融業的員工。使用 AI 的受訪者較常表示工作滿意度和心理健康有所改善。這項發現提醒我，試行計劃除了記錄節省的時間，也應直接詢問同事：減少整理名單後，是否有更多時間專注選人，還是需要承擔更多邀約？</p></div>
+<div class="chapter-panel environment-panel"><h3 class="subhead">5.4 檢驗福祉方案的成效</h3><p><a href="#ref-milanez">Milanez（2023）</a>在製造業及金融業案例中同時觀察到單調任務減少和工作強度上升。因此，試行四週後，我會比較團隊在試行前後每宗合作的審稿中斷次數及下班後跟進次數，並匿名詢問員工能否安心提出工作量過高。若下班後跟進增加，便減少同時發出的邀約或調整急件輪值。<a href="#ref-molina">Molina 等人（2024）</a>指出 AI 員工管理系統可能加強監控，故檢討只使用團隊層面的紀錄。這種從工作安排入手的做法，亦呼應<a href="#ref-who">世界衛生組織（2022）</a>對組織層面介入的建議。</p></div>
+</section>
+<section id="reflection">
+<div class="eyebrow">06 / 專業反思與職涯規劃</div>
+<h2>專業反思與未來發展</h2>
+
+<div class="card mint"><h3>職涯發展重點</h3><p>我計劃在海外社媒領域發展創作者合作策略與項目管理能力，並學習評估 AI 在團隊中的用途。以產品評測為例，我希望能從受眾分析提出合作人選，在執行中記錄哪些 AI 建議需要修正，並在項目結束時一併檢視內容品質、審核工時及團隊意見，作為下一次分工的依據。</p>
+</div>
+<h3>以 Gibbs 反思循環檢視工作經驗</h3><p><a href="#ref-gibbs">Gibbs（1988）</a>將反思分為六個階段，由描述經驗開始，以制定行動計劃作結。</p><div class="timeline">
+<div class="event"><h3>描述 <span lang="en">(Description)</span></h3><p>過往工作橫跨創作者資料整理、合作溝通、產品寄送與內容交付，需要在不同平台和時區之間協調資訊，並確保各項合作按進度推進。交接時，同事既要知道產品運送到哪一步，也要知道創作者承諾的發布日期。</p></div>
+<div class="event"><h3>感受 <span lang="en">(Feelings)</span></h3><p>當多項合作同時進行時，我最明顯的壓力來自資料分散、回覆時間不同，以及進度需要反覆確認。我希望工具能減少這些耗時環節，讓我更專注於合作品質。最令我困擾的是無法即時分辨哪些事項可以等到下一個工作時段。</p></div>
+<div class="event"><h3>評價 <span lang="en">(Evaluation)</span></h3><p>來源和更新時間容易核對時，進度摘要才有實務價值。我會以同事能否在採取行動前核實每項狀態，評估 AI 輔助產生的摘要。例如，「已寄出」和「已簽收」需要分開記錄，兩者對發布安排有不同影響。</p></div>
+<div class="event"><h3>分析 <span lang="en">(Analysis)</span></h3><p>合作從聯繫進入寄送階段時，接手的同事需要知道已確認的期限及最新物流狀態。紀錄分散、欄位不一致，令交接更難追蹤。即使摘要寫得很清楚，接手者仍需要知道誰能確認一項有爭議的狀態。</p></div>
+<div class="event"><h3>結論 <span lang="en">(Conclusion)</span></h3><p>我現在衡量交接品質的標準，是同事能否在毋須向我查詢的情況下，確認目前狀態、下一步行動和負責人。這也讓我把同事接手時需要補問的次數，納入評估流程的準則。</p></div>
+<div class="event"><h3>行動計劃 <span lang="en">(Action Plan)</span></h3><p>未來我會先選擇一項重複性高、風險較低的任務，訂定資料欄位和品質標準，再測試合適工具，記錄錯誤及人工修正情況；同時持續提升數據分析、跨文化溝通和項目規劃能力。試行後，我會邀請接手的同事指出最難理解的一項資料，再修訂範本。</p></div></div>
+<h3 class="subhead">外部環境變化與職涯策略</h3>
+<p>我把以下三種變化納入職涯規劃。</p>
+<table><thead><tr><th scope="col">可能變化</th><th scope="col">對工作的影響</th><th scope="col">我的準備方向</th></tr></thead>
+<tbody>
+<tr><td>人工智能應用更普及</td><td>資料整理、初步內容製作及例行報告更容易自動化</td><td>提升資料驗證、策略分析及流程設計能力</td></tr>
+<tr><td>市場差異更受重視</td><td>本地文化、消費者偏好及市場規範影響溝通方式</td><td>深化跨文化溝通、本地化判斷及市場研究</td></tr>
+<tr><td>平台與人才需求改變</td><td>合作渠道、內容形式和所需技能持續變化</td><td>保持學習彈性，培養可轉移技能並定期檢視方向</td></tr>
+</tbody>
+</table>
+<h3 class="subhead">未來兩年的專業發展計劃</h3>
+<table><thead><tr><th scope="col">時間</th><th scope="col">發展重點</th><th scope="col">具體行動與成果</th></tr></thead>
+<tbody>
+<tr><td>0–6 個月</td><td>建立數碼基礎</td><td>加強人工智能素養、資料查證及自動化工具應用，整理一套可重複使用的紅人研究流程。</td></tr>
+<tr><td>6–12 個月</td><td>應用於真實項目</td><td>把數碼工具應用於紅人研究、內容本地化或市場分析，記錄品質檢查和人工審核步驟。</td></tr>
+<tr><td>12–18 個月</td><td>提升策略與協作能力</td><td>加強市場分析、跨文化溝通和跨部門協作，能清楚解釋數據如何支持社媒策略決策。</td></tr>
+<tr><td>18–24 個月</td><td>承擔項目規劃</td><td>嘗試規劃及評估完整的海外社媒項目，兼顧業務成果、團隊工作量和合作品質。</td></tr>
+</tbody>
+</table>
+</section><section id="references">
+<div class="eyebrow">07 / 參考文獻</div>
+<h2>參考文獻</h2>
+<ul class="bibliography" lang="en">
+<li id="ref-gibbs">Gibbs, G. (1988). <i>Learning by doing: A guide to teaching and learning methods</i>. Further Education Unit, Oxford Polytechnic. <a href="https://radar.brookes.ac.uk/radar/file/a7e1f738-c0a2-47b5-8ab7-95b8973cdbf9/1/Learning%20by%20doing%20-%20Graham%20Gibbs.pdf" rel="noopener" target="_blank">https://radar.brookes.ac.uk/radar/file/a7e1f738-c0a2-47b5-8ab7-95b8973cdbf9/1/Learning%20by%20doing%20-%20Graham%20Gibbs.pdf</a></li>
+<li id="ref-lane">Lane, M., Williams, M., &amp; Broecke, S. (2023). <i>The impact of AI on the workplace: Main findings from the OECD AI surveys of employers and workers</i> (OECD Social, Employment and Migration Working Papers No. 288). OECD Publishing. <a href="https://doi.org/10.1787/ea0a0fe1-en" target="_blank" rel="noopener">https://doi.org/10.1787/ea0a0fe1-en</a></li>
+<li id="ref-milanez">Milanez, A. (2023). <i>The impact of AI on the workplace: Evidence from OECD case studies of AI implementation</i> (OECD Social, Employment and Migration Working Papers No. 289). OECD Publishing. <a href="https://doi.org/10.1787/2247ce58-en" rel="noopener" target="_blank">https://doi.org/10.1787/2247ce58-en</a></li>
+<li id="ref-molina">Molina, Ó., Caprile, M., Arasanz, J., Sanz de Miguel, P., &amp; Moral-Martín, D. (2024). <i>Worker participation and representation: The impact on risk prevention of AI worker management systems</i>. European Agency for Safety and Health at Work. <a href="https://doi.org/10.2802/7488542" rel="noopener" target="_blank">https://doi.org/10.2802/7488542</a></li>
+<li id="ref-who">World Health Organization. (2022). <i>WHO guidelines on mental health at work</i>. <a href="https://www.who.int/publications/i/item/9789240053052" rel="noopener" target="_blank">https://www.who.int/publications/i/item/9789240053052</a></li>
+</ul>
+<div class="ai-use-statement"><strong>AI 使用聲明</strong><p>本人完成原稿研究、反思與文獻核對，並向生成式 AI 提交自己的觀點與論據。修訂期間，我使用該工具協助內容編修、檢查用語準確性、改善學術表達、調整格式及製作網頁，並保留原有論點。凡由 AI 生成或修改的內容，均經本人審閱及修訂。</p></div></section>
+<footer class="footer">FENG GAN TOMMY</footer>
+
+<script>
+const navigation = document.querySelector('body > nav');
+const measureNavigation = () => document.documentElement.style.setProperty('--nav-height', navigation.offsetHeight + 'px');
+measureNavigation();
+new ResizeObserver(measureNavigation).observe(navigation);
+navigation.querySelectorAll('.navdropdown a').forEach(link => {
+  link.addEventListener('click', () => {
+    link.closest('details').open = false;
+    measureNavigation();
+  });
+});
+</script>
+</body></html>

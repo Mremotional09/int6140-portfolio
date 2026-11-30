@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="FENG GAN TOMMY's portfolio showcasing overseas social media experience, professional capabilities, emerging technology and career reflection." name="description"/>
+<title>FENG GAN TOMMY | Personal &amp; Professional Portfolio</title>
+<style>
+:root{
+  --plum:#24152F;
+  --plum-2:#382448;
+  --cream:#F7F2E9;
+  --paper:#FFFDF8;
+  --lime:#D7F45B;
+  --coral:#FF705E;
+  --lav:#EDE4F3;
+  --lav-2:#E2D5EC;
+  --ink:#24152F;
+  --muted:#61566A;
+  --line:#D9D0C6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Times New Roman", Times, serif;line-height:1.72}
+a{color:#684080;text-decoration-thickness:1.5px;text-underline-offset:3px}
+a:hover{color:#D94E42}
+nav{position:sticky;top:0;z-index:20;background:var(--plum);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:14px max(5vw,20px);gap:20px;border-bottom:3px solid var(--lime)}
+.brand{font-weight:900;letter-spacing:.07em;text-decoration:none;color:var(--paper)}
+.navlinks{display:flex;gap:18px;flex-wrap:wrap}
+.navlinks a{font-size:12pt;text-decoration:none;color:#F4EDF6;letter-spacing:.02em;white-space:nowrap}
+.navlinks a:hover{color:var(--lime)}
+section{padding:78px max(6vw,22px);scroll-margin-top:76px}
+#home.hero{background:var(--plum);color:var(--paper);min-height:76vh;display:grid;grid-template-columns:1fr;align-items:center;gap:0;padding-top:70px;position:relative;overflow:hidden}
+#home .hero-copy{width:100%;max-width:1120px;margin:0 auto}
+#home .stats{max-width:900px}
+#home .kicker{color:var(--lime);text-transform:uppercase;letter-spacing:.16em;font-size:12pt;font-weight:800}
+#home h1{font-size:12pt;line-height:.92;letter-spacing:-.07em;margin:20px 0;color:var(--paper)}
+#home h1 span{color:var(--lime)}
+#home p{max-width:680px;color:#F5EEF7;font-size:12pt}
+.pill{display:inline-block;border:1px solid #A996B5;border-radius:99px;padding:7px 13px;margin:5px 5px 0 0;font-size:12pt;color:var(--paper);background:rgba(255,255,255,.035)}
+.pill:hover{border-color:var(--lime);color:var(--lime)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:35px}
+.stat{background:#382448;border:1px solid rgba(215,244,91,.18);border-radius:16px;padding:18px}
+.stat b{font-size:12pt;color:var(--lime);display:block;line-height:1.2}
+.stat span{font-size:12pt;color:#F5EEF7}
+#about{background:var(--cream)}
+#experience{background:#EEE7F1}
+#skills{background:var(--paper)}
+#research{background:var(--plum)!important;color:var(--cream)!important}
+#workplace{background:#EEE7F1}
+#reflection{background:#F4EFE7}
+#references{background:var(--lav)}
+h2{font-size:12pt;line-height:1.12;letter-spacing:-.045em;margin:0 0 20px;color:var(--plum)}
+h3{font-size:12pt;line-height:1.35;margin:0 0 10px;color:var(--plum)}
+.lead{font-size:12pt;max-width:900px;color:#4E4356}
+.eyebrow{font-size:12pt;letter-spacing:.13em;text-transform:uppercase;font-weight:850;color:#76518A;margin-bottom:13px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}
+.card{background:var(--paper);color:var(--ink);border-radius:20px;padding:26px;border:1px solid var(--line);box-shadow:0 10px 26px rgba(36,21,47,.045)}
+.card h3,.card p,.card li{color:var(--ink)}
+.card.dark{background:var(--plum);color:var(--paper);border:1px solid #493455}
+.card.dark h3,.card.dark p,.card.dark li{color:var(--paper)}
+.card.mint{background:var(--lime);color:var(--plum);border-color:#B7D43D}
+.card.mint h3,.card.mint p,.card.mint li{color:var(--plum)}
+.card.coral{background:#FFE0D6;color:#48251F;border-color:#F4B9A9}
+.card.coral h3,.card.coral p,.card.coral li{color:#48251F}
+.card.lav{background:#E5D9F0;color:#30203C;border-color:#CBB8DD}
+.card.lav h3,.card.lav p,.card.lav li{color:#30203C}
+.big{font-size:12pt;line-height:1;font-weight:900;letter-spacing:-.06em;color:var(--plum)}
+.tag{font-size:12pt;text-transform:uppercase;letter-spacing:.09em;font-weight:850;color:#75508C}
+.timeline{border-left:2px solid #B39BC2;padding-left:24px;margin:28px 0}
+.event{position:relative;margin:0 0 28px}
+.event:before{content:"";position:absolute;left:-32px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--coral);border:3px solid var(--cream)}
+ul{padding-left:22px}
+li{margin:7px 0}
+.bar{height:12px;background:#DDD4E1;border-radius:20px;overflow:hidden;margin:8px 0 18px}
+.bar i{display:block;height:100%;background:var(--coral);border-radius:20px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:25px 0}
+.step{background:var(--paper);color:var(--plum);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;font-weight:700}
+.step span{display:block;font-size:12pt;color:var(--muted);font-weight:400;margin-top:5px}
+.note{background:#F0F7C9;border-left:4px solid #A6C62D;padding:15px 18px;border-radius:8px;margin:18px 0;color:#29320F}
+.note p,.note b{color:#29320F}
+.source{font-size:12pt;color:#62586A}
+.footer{background:var(--plum);color:#F5EEF7;padding:35px 6vw;font-size:12pt;border-top:4px solid var(--lime)}
+table{width:100%;border-collapse:collapse;background:var(--paper);color:var(--ink);border-radius:12px;overflow:hidden;margin:20px 0;border:1px solid var(--line);box-shadow:0 8px 22px rgba(36,21,47,.04)}
+th,td{text-align:left;padding:13px;border-bottom:1px solid #E6DED5;vertical-align:top;color:var(--ink)}
+th{background:#382448;color:var(--paper);font-size:12pt}
+td{background:var(--paper);color:var(--ink)}
+tr:nth-child(even) td{background:#F7F2E9}
+#research>h2,#research>h3{color:var(--lime)!important}
+#research .card h3{color:var(--plum)!important}
+#research .eyebrow{color:var(--lime)}
+#research .lead,#research>p:not(.source){color:#F5EEF7}
+#research .card{background:var(--paper);color:var(--ink)}
+#research .card h3,#research .card p,#research .card li{color:var(--ink)}
+#research .note{background:#F0F7C9;color:#29320F}
+#research .note p,#research .note b{color:#29320F}
+#research table{background:var(--paper)}
+#research th{background:#382448;color:var(--paper)}
+#research td{background:var(--paper);color:var(--ink)}
+#research tr:nth-child(even) td{background:#F7F2E9}
+#research a{color:var(--lime)}
+#research a:hover{color:var(--coral)}
+@media(max-width:800px){
+  #home.hero{grid-template-columns:1fr;min-height:auto;gap:0}
+  .navlinks{display:flex!important}
+  .grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  section{padding:58px 22px}
+  .stats{gap:7px}
+  .stat{padding:12px}
+  .stat b{font-size:12pt}
+  #home h1{font-size:12pt}
+  table{font-size:12pt}
+  th,td{padding:10px}
+}
+@media print{
+  nav{position:static}
+  #home.hero{min-height:0}
+  section{padding:35px 25px}
+  a{text-decoration:none}
+}
+/* Accessible, always-visible sticky navigation */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:var(--plum);color:var(--paper);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:13px max(4vw,18px);gap:20px;
+  border-bottom:3px solid var(--lime);
+  box-shadow:0 5px 18px rgba(20,10,28,.12);
+}
+.brand{font-weight:900;letter-spacing:.07em;text-decoration:none;color:var(--paper);flex:0 0 auto}
+.navlinks{
+  display:flex!important;align-items:center;justify-content:flex-end;
+  gap:clamp(8px,1.1vw,17px);flex:1;min-width:0;
+  flex-wrap:nowrap;overflow:visible;
+}
+.navlinks>a,.navgroup>summary{
+  display:block;font-size:12pt;
+  text-decoration:none;color:#F4EDF6;letter-spacing:.01em;
+  white-space:nowrap;cursor:pointer;
+}
+.navlinks>a:hover,.navgroup>summary:hover{color:var(--lime)}
+.navgroup{position:relative;flex:0 0 auto;list-style:none}
+.navgroup>summary{list-style:none}
+.navgroup>summary::-webkit-details-marker{display:none}
+.navgroup>summary::after{content:"⌄";margin-left:6px;color:var(--lime)}
+.navdropdown{
+  position:absolute;top:calc(100% + 12px);right:0;z-index:120;
+  min-width:220px;padding:8px;display:flex;flex-direction:column;gap:3px;
+  background:var(--plum-2);border:1px solid #6D587B;border-radius:12px;
+  box-shadow:0 14px 28px rgba(20,10,28,.25);
+}
+.navgroup:not([open]) .navdropdown{display:none}
+.navdropdown a{display:block;padding:9px 11px;border-radius:8px;color:#F4EDF6;text-decoration:none;white-space:nowrap;font-size:12pt}
+.navdropdown a:hover{background:rgba(215,244,91,.12);color:var(--lime)}
+section{scroll-margin-top:104px}
+@media(max-width:1050px){
+  nav{align-items:flex-start;flex-direction:column;gap:8px;padding:12px 18px}
+  .brand{font-size:12pt}
+  .navlinks{
+    width:100%;justify-content:flex-start;flex-wrap:wrap;overflow:visible;
+    gap:7px 15px;padding:2px 0 4px;
+  }
+  .navlinks>a,.navgroup>summary{font-size:12pt}
+  .navgroup{position:relative}
+  .navdropdown{position:static;min-width:0;margin-top:7px;box-shadow:none}
+  section{scroll-margin-top:132px}
+}
+@media(max-width:800px){
+  #home.hero{grid-template-columns:1fr;min-height:auto;gap:0}
+  .navlinks{display:flex!important}
+  .grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  section{padding:58px 22px;scroll-margin-top:150px}
+  .stats{gap:7px}
+  .stat{padding:12px}
+  .stat b{font-size:12pt}
+  #home h1{font-size:12pt}
+  table{font-size:12pt}
+  th,td{padding:10px}
+}
+/* Added portfolio visuals: editable HTML/CSS/SVG */
+.visual-panel{
+  background:var(--paper); color:var(--ink); border:1px solid var(--line);
+  border-radius:20px; padding:clamp(18px,3vw,30px); margin:26px 0;
+  box-shadow:0 10px 26px rgba(36,21,47,.06);
+}
+.visual-panel h3{color:var(--plum)!important;margin:5px 0 8px}
+.visual-panel p{color:#4E4356}
+.visual-kicker{
+  display:inline-block;font-size:12pt;letter-spacing:.12em;font-weight:850;
+  color:#76518A;text-transform:uppercase;margin-bottom:5px
+}
+.workflow-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0 12px
+}
+.workflow-node{
+  background:#F7F2E9;border:1px solid #D9D0C6;border-radius:15px;padding:16px;
+  min-width:0;position:relative
+}
+.workflow-node h4{color:#24152F;font-size:12pt;line-height:1.35;margin:7px 0 12px}
+.workflow-index{
+  display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+  border-radius:50%;background:#24152F;color:#D7F45B;font-weight:850;font-size:12pt
+}
+.workflow-role{
+  display:inline-block;border-radius:99px;padding:3px 9px;font-size:12pt;
+  font-weight:850;letter-spacing:.03em;margin:6px 0 4px
+}
+.workflow-role.ai{background:#24152F;color:#D7F45B}
+.workflow-role.human{background:#E5D9F0;color:#382448}
+.workflow-node p{font-size:12pt;line-height:1.55;margin:3px 0 8px;color:#382F3D}
+.workflow-note{
+  background:#F0F7C9;border-left:4px solid #A6C62D;border-radius:8px;
+  padding:12px 15px;margin-top:16px;color:#29320F;font-size:12pt
+}
+.workflow-note p{color:#29320F;margin:0}
+.ai-use-statement{
+  margin-top:28px;padding:17px 20px;border-left:4px solid #A6C62D;
+  border-radius:10px;background:#F0F7C9;color:#29320F
+}
+.ai-use-statement strong{display:block;color:#29320F;margin-bottom:4px}
+.ai-use-statement p{margin:0;color:#29320F}
+@media(max-width:1000px){.workflow-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){
+  .workflow-grid{grid-template-columns:1fr}
+  .workflow-node{padding:15px}
+  .visual-panel{padding:17px}
+}
+html, body {font-size:12pt; line-height:1.6}
+h1, h2, h3, h4 {line-height:1.35; letter-spacing:normal; font-weight:700}
+#home h1 {line-height:1.35; letter-spacing:normal}
+p, #home p, .workflow-node p {line-height:1.6; margin:0 0 .8em}
+p:last-child {margin-bottom:0}
+.subhead {margin-top:2em}
+nav .navlinks {flex-wrap:wrap; gap:.35rem .9rem}
+nav a, nav summary {line-height:1.4}
+a:focus-visible, summary:focus-visible {outline:2px solid currentColor; outline-offset:3px}
+table {table-layout:fixed}
+th, td {padding:.65em; overflow-wrap:anywhere; vertical-align:top}
+.bibliography {list-style:none; padding:0; max-width:75ch}
+.bibliography li {padding-left:1.5em; text-indent:-1.5em; margin:0 0 .8em; overflow-wrap:anywhere; scroll-margin-top:104px}
+.bibliography li:target {background:var(--paper)}
+@media (max-width:1050px) {nav {position:static} section, .bibliography li {scroll-margin-top:1rem}}
+
+html {scroll-padding-top:var(--nav-height, 7rem)}
+body > nav {position:sticky; top:0; z-index:120}
+section, .bibliography li {scroll-margin-top:12px}
+#home h1 {font-size:clamp(2.6rem,8vw,7.5rem); line-height:1; letter-spacing:-.035em}
+#home .stat b {font-size:clamp(1.55rem,4vw,2.2rem)}
+section > h2 {font-size:clamp(2rem,4.8vw,3.8rem); line-height:1.15}
+h3 {font-size:1.25rem}
+h4, .workflow-node h4 {font-size:1.125rem}
+.eyebrow {font-size:.85rem; font-weight:700}
+#about {background:linear-gradient(145deg,#f7f2e9 50%,#ece0f2)}
+#experience {background:linear-gradient(145deg,#e2d5ec,#eee7f1)}
+#research {background:linear-gradient(150deg,#24152f,#39264b) !important}
+#research .eyebrow {color:var(--lime)}
+#research .card a {color:#684080}
+#research .card a:hover {color:#522765}
+#workplace .wellbeing-grid {grid-template-columns:repeat(3,minmax(0,1fr)); align-items:stretch}
+.review-card .subhead {margin-top:0}
+#reflection > .card {margin-bottom:1.5rem}
+@media (max-width:650px) {
+  #workplace .wellbeing-grid {grid-template-columns:1fr}
+  nav .navdropdown {position:absolute; right:auto; left:0; min-width:max-content}
+}
+
+@supports (grid-template-rows:subgrid) {
+.workflow-node {display:grid; grid-row:span 6; grid-template-rows:subgrid; row-gap:0; align-items:start; justify-items:start}
+}
+#workplace .chapter-panel {padding:clamp(18px,3vw,32px);margin:24px 0;border:1px solid #cbbbd4;border-radius:18px;color:var(--ink)}
+#workplace .chapter-panel h3:first-child {margin-top:0}
+.training-panel {background:#ede4f3}
+.health-panel {background:#fff4df}
+.environment-panel {background:#e4efe8}
+#references .bibliography {font:12pt/2 "Times New Roman",Times,serif;letter-spacing:normal;max-width:85ch}
+#references .bibliography li {margin:0;padding:0 0 0 .5in;text-indent:-.5in;line-height:2}
+.card.mint {background:#f2f5ec;border-color:#d5ddcc;color:#28332a}
+.ai-use-statement {background:#f6f7f2;border-left-color:#a8b69a}
+</style></head><body>
+<nav>
+<a class="brand" href="#home">Home</a>
+<div class="navlinks"><a href="index.html">繁體中文</a>
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills &amp; Achievements</a>
+<a href="#research">Learning &amp; Research</a>
+<details class="navgroup">
+<summary>Well-being &amp; Reflection</summary>
+<div class="navdropdown">
+<a href="#workplace">Workplace Well-being</a>
+<a href="#reflection">Professional Reflection</a>
+</div>
+</details>
+<a href="#references">References</a>
+</div>
+</nav>
+<section class="hero" id="home">
+<div class="hero-copy"><h1>FENG GAN TOMMY</h1>
+<p>Overseas Social Media · Chinese–English Translation · Emerging Technology</p>
+<div><span class="pill">Overseas Social Media</span><span class="pill">Influencer Partnerships</span><span class="pill">Cross-cultural Communication</span><span class="pill">Future of Work</span></div>
+<div class="stats"><div class="stat"><b>1,500+</b><span>Creators researched and organised</span></div><div class="stat"><b>75+</b><span>Content collaborations coordinated</span></div><div class="stat"><b>3,300+</b><span>Members in the US community</span></div></div>
+</div>
+</section>
+<section id="about">
+<div class="eyebrow">01 / ABOUT</div>
+<h2>Profile &amp; Professional Focus</h2>
+
+<p class="lead">I am currently pursuing postgraduate studies in Hong Kong, with experience in overseas social media, influencer partnerships, community management and cross-cultural communication. My academic background in English and translation enables me to work with multilingual content and help brands communicate effectively with audiences across different markets.</p>
+<div class="grid">
+<div class="card mint"><h3>Professional Focus</h3><p>I bring translation and audience research to creator partnerships, from screening accounts to adapting outreach for different markets.</p></div>
+<div class="card"><h3>Cross-cultural Communication</h3><p>Cantonese — Native<br/>Mandarin — Fluent<br/>English — Fluent</p></div></div>
+<h3 class="subhead">Education</h3><div class="timeline">
+<div class="event"><h3>The University of Hong Kong</h3><b>MA in Emerging Technologies for the Future of Work (MA(ETFW))</b><p>September 2026 – Present</p><p class="source">Relevant areas of study: emerging technologies and workforce development; artificial intelligence, knowledge management and professional development; digital leadership; data mining and trend forecasting; and the future of work.</p></div>
+<div class="event"><h3>Jinan University</h3><b>Master of Arts in English Translation</b><p>September 2023 – June 2025</p></div>
+<div class="event"><h3>Jinan University</h3><b>Bachelor of Arts in English</b><p>September 2019 – June 2023 · Average score: 88.4/100 · Ranked 1st in class</p></div></div>
+</section>
+<section id="experience">
+<div class="eyebrow">02 / EXPERIENCE</div>
+<h2>Overseas Social Media &amp; Cross-cultural Experience</h2>
+
+<div class="card"><div class="tag">Key Experience · March–August 2026</div><h3>International Consumer Brand</h3><p><b>Influencer Partnerships &amp; Community Management</b></p>
+<ul><li>Managed overseas creator partnerships across YouTube, Instagram, Facebook and Reddit.</li><li>Screened more than 1,500 international creators and maintained their records, assessing audience fit, content relevance, account quality and reach.</li><li>Independently coordinated more than 75 product-review and content collaborations from outreach through publication, working with creators, logistics, customer service and internal teams.</li><li>Followed up on affiliate and paid partnerships and supported Facebook, Instagram and YouTube communities, including a US community with more than 3,300 members.</li></ul></div>
+<div class="grid"><div class="card"><div class="tag">September 2024 – January 2025</div><h3>Shanghai Yiguo Yimin Translation Services Co., Ltd.</h3><b>Translation Specialist</b><p>Completed Chinese–English translation assignments across brand communications, publishing, technical and engineering materials, alongside terminology research and cross-disciplinary content analysis.</p></div>
+<div class="card"><div class="tag">September 2022 – June 2023</div><h3>Chuhai Notes</h3><b>Translation Specialist</b><p>Localised product descriptions and brand communications, maintained website and blog content, and supported search engine optimisation (SEO), content management and competitor research.</p></div></div>
+</section>
+<section id="skills">
+<div class="eyebrow">03 / SKILLS &amp; ACHIEVEMENTS</div>
+<h2>Professional Skills &amp; Leadership</h2>
+
+<div class="grid">
+<div class="card"><h3>Overseas Social Media &amp; Community Management</h3><p>Influencer / Key Opinion Leader (KOL) partnerships · Community management · Content planning · Affiliate partnerships · Project coordination</p></div>
+<div class="card coral"><h3>Content &amp; Cross-cultural Communication</h3><p>Content localisation · Chinese–English translation · Cross-cultural communication · Audience-focused messaging</p></div>
+<div class="card lav"><h3>Research &amp; Data Analysis</h3><p>Market research · Competitor analysis · Creator screening · Terminology research · Content analysis</p></div>
+<div class="card dark"><h3>Emerging Technology</h3><p>AI-assisted research · AI-assisted content creation · AI agents and human–AI collaboration</p></div></div>
+<h3 class="subhead">Leadership &amp; Recognition</h3><ul><li>Led a volunteer team of more than 100 people, organising bilingual and community English activities for over 500 participants.</li><li>Received recognition for an outstanding public-service project.</li><li>Led the research, proposal and presentation for a cross-cultural education project that was selected as a key supported project in Guangdong Province.</li><li>Awards include the Guangdong Provincial Government Scholarship, JNUHelper Outstanding Team Leader and Outstanding Senior Student Mentor.</li></ul>
+<h3 class="subhead">Evaluating Creator Partnerships Across Markets</h3><p>I assess potential creators by looking at where their audience is based, how they present comparable products and what questions viewers ask. After publication, I would compare delivery against the brief and review audience responses. Those observations can inform creator selection and briefing for the next campaign.</p>
+</section>
+<section id="research">
+<div class="eyebrow">04 / AI &amp; THE FUTURE OF OVERSEAS SOCIAL MEDIA</div>
+<h2>How AI Is Changing Overseas Social Media Work</h2>
+<p class="lead" style="color:#e4e2e9">Drawing on my previous overseas social media experience, this section examines how AI affects everyday workflows, professional capabilities and accountability.</p>
+<div class="card" style="margin-top:28px">
+<h3>4.1 Changing Tasks and Professional Accountability</h3>
+<p>Screening creators for an overseas product review involves collecting links, categorising videos and reading comments across accounts. I could give AI public work samples from the same period and ask it to organise them by product category, demonstration style and recurring viewer questions, with a source for each observation. This can reduce manual data entry and let me compare product knowledge, clarity of explanation and responsiveness across candidates. I can then spend more time watching representative videos before deciding whom to approach.</p>
+
+</div>
+<h3 class="subhead">4.2 Workflow for Overseas Influencer Partnerships</h3>
+<div class="visual-panel workflow-panel"><h3>Proposed AI Agent Workflow for Creator Partnerships</h3><div class="workflow-grid"><div class="workflow-node"><span class="workflow-index">01</span><h4>Creator Discovery</h4><span class="workflow-role ai">AI CAN SUPPORT</span><p>Organise public information, expand search terms and build a candidate list.</p><span class="workflow-role human">HUMAN ACCOUNTABILITY</span><p>Verify sources, audience location and market relevance.</p></div><div class="workflow-node"><span class="workflow-index">02</span><h4>Screening &amp; Evaluation</h4><span class="workflow-role ai">AI CAN SUPPORT</span><p>Structure account characteristics, content themes and engagement data against criteria.</p><span class="workflow-role human">HUMAN ACCOUNTABILITY</span><p>Assess audience quality, brand fit and content risks.</p></div><div class="workflow-node"><span class="workflow-index">03</span><h4>Partnership Communication</h4><span class="workflow-role ai">AI CAN SUPPORT</span><p>Draft invitations, translate messages, organise replies and set follow-up reminders.</p><span class="workflow-role human">HUMAN ACCOUNTABILITY</span><p>Adapt tone, negotiate terms, build trust and approve external commitments.</p></div><div class="workflow-node"><span class="workflow-index">04</span><h4>Performance Analysis</h4><span class="workflow-role ai">AI CAN SUPPORT</span><p>Consolidate campaign data, compare metrics and prepare an initial summary.</p><span class="workflow-role human">HUMAN ACCOUNTABILITY</span><p>Interpret results and decide next steps and partnership direction.</p></div></div></div>
+<h3 class="subhead">4.3 Capabilities for Overseas Social Media Professionals</h3>
+<p>The role requires instructions that translate a campaign goal into a task staff can verify. To find a creator who can demonstrate installation, I would ask AI to identify relevant passages in supplied videos or transcripts, give timestamps and flag missing evidence. I would check the original footage for omitted steps and verify product terminology across languages. Where reliable audience location data are unavailable, I would mark that field for verification. These tasks call for prompt design, source checking and multilingual review.</p>
+<table>
+<thead><tr><th scope="col">Core Capability</th><th scope="col">Why It Matters</th></tr></thead>
+<tbody>
+<tr><td>AI Literacy &amp; Verification</td><td>Understanding tool limitations, identifying errors or bias, and protecting personal and business information.</td></tr>
+<tr><td>Data Analysis &amp; Problem Definition</td><td>Identifying the problem that needs to be solved, selecting appropriate metrics and interpreting results.</td></tr>
+<tr><td>Strategic Thinking &amp; Professional Judgement</td><td>Turning information into brand positioning, market choices and practical actions.</td></tr>
+<tr><td>Cross-cultural Communication</td><td>Understanding context, cultural differences and consumer expectations across markets.</td></tr>
+<tr><td>Creativity &amp; Relationship Management</td><td>Developing valuable ideas, building trust and maintaining long-term partnerships.</td></tr>
+</tbody>
+</table><p>During recruitment, a team could ask candidates to compare two creator accounts and explain their choice to assess audience analysis and cross-cultural judgement. Pairing colleagues with market knowledge and colleagues familiar with the tools would give staff at different career stages opportunities to practise screening and negotiation.</p>
+<h3 class="subhead">4.4 Risks and Responsibilities in AI Use</h3>
+<div class="grid">
+<div class="card"><h3>Information Accuracy</h3><p>AI may generate inaccurate information or provide plausible-sounding answers when data is incomplete. Important information must be checked against reliable sources.</p></div>
+<div class="card"><h3>Bias &amp; Fairness</h3><p>If the input data is incomplete or biased, the resulting analysis and recommendations may also be affected.</p></div>
+<div class="card"><h3>Privacy &amp; Business Information</h3><p>Creator contact details, contracts, customer information and unpublished overseas social media plans should not be entered into tools that have not been approved for such use.</p></div>
+<div class="card"><h3>Independent Review</h3><p>Compare shortlisted accounts against the screening criteria before deciding whom to contact.</p></div>
+</div>
+<h3 class="subhead">4.5 Digital Transformation and Workflow Redesign</h3>
+<p>I propose using one approved brief for outreach, shipping and content review. After a creator replies, AI could extract the model, deliverables and dates from approved correspondence and flag unresolved points. The specialist would check the original messages and confirm the terms with the creator before dispatch. If delivery is delayed, AI could flag affected filming dates and update reminders once both parties agree a new date. On receipt of the content, the tool could generate a checklist from the same brief. The specialist would review the work and send consolidated feedback. Each stage would reuse information already checked.</p>
+</section>
+<section id="workplace">
+<div class="eyebrow">05 / WORKPLACE DESIGN &amp; EMPLOYEE WELL-BEING</div>
+<h2>Workplace Design and Well-being in Overseas Social Media Teams</h2>
+<div class="chapter-panel environment-panel"><h3 class="subhead">5.1 Workload and Focus Time in Creator Partnerships</h3><p>In my previous overseas social media work, I evaluated creators’ work and followed up on product shipments and content delivery. Creator screening requires concentration, parcel enquiries can be urgent and content review involves several colleagues. Routing all three through instant messages fragments review time. Faster AI-assisted outreach still creates downstream shipping and review work. My design would make that workload visible and give staff a way to request support or a revised deadline.</p></div>
+<div class="chapter-panel training-panel"><h3 class="subhead">5.2 Space for concentration and collaboration</h3><p>I would pilot the design with one product. In week one, social media, logistics and content staff would examine an interrupted review and identify which enquiry actually required an immediate response. They would reserve review periods on a shared calendar, provide quiet desks in the office and let remote colleagues mute routine notifications. A shared discussion space would handle disagreements about product information or filming requirements. One colleague would cover urgent enquiries on rotation, with a corresponding reduction in their review assignments.</p></div>
+<div class="chapter-panel health-panel"><h3 class="subhead">5.3 Giving employees a say in workload</h3><p>AI could group upcoming submissions by confirmed due date. Before managers assign more outreach, staff would add time needed for replacement shipments, reshoots or complex revisions. A new colleague and a market specialist could review a submission together, giving the newcomer a chance to explain their assessment. Remote colleagues could contribute before the meeting, and managers would report which suggestions they adopted. This reserves paid time for learning, asking for help and influencing decisions.</p><p>In a survey of manufacturing and finance workers across seven countries, AI users more often reported improvements than deterioration in job satisfaction and mental health (<a href="#ref-lane">Lane et al., 2023</a>). I would therefore ask colleagues whether time saved compiling lists gave them more room to assess creators or simply led to more outreach assignments.</p></div>
+<div class="chapter-panel environment-panel"><h3 class="subhead">5.4 Evaluating employee well-being</h3><p><a href="#ref-milanez">Milanez (2023)</a> documented both reduced tedium and higher work intensity in manufacturing and finance cases. After four weeks, I would compare review interruptions and after-hours enquiries per collaboration before and during the pilot, and anonymously ask whether staff feel able to raise workload concerns. More evening work would prompt a smaller outreach batch or revised urgent cover. Given the surveillance risks in AI-based worker management discussed by <a href="#ref-molina">Molina et al. (2024)</a>, reviews would use team-level records. Changing work arrangements also follows the <a href="#ref-who">World Health Organization’s (2022)</a> recommendation for organisational interventions.</p></div>
+</section>
+<section id="reflection">
+<div class="eyebrow">06 / REFLECTION &amp; CAREER DEVELOPMENT</div>
+<h2>Professional Reflection</h2>
+
+<div class="card mint"><h3>Professional Development Priorities</h3><p>My career goal is to develop creator partnership strategy and project management skills in overseas social media. For a product review campaign, I want to use audience research to recommend creators, document which AI suggestions need correction and assess content quality alongside review time and team feedback. Those findings would inform how responsibilities are assigned on the next campaign.</p>
+</div>
+<h3>Reflecting on Work Experience with Gibbs' Reflective Cycle</h3><p><a href="#ref-gibbs">Gibbs (1988)</a> structures reflection in six stages, from describing the experience to planning the next action.</p><div class="timeline">
+<div class="event"><h3>Description</h3><p>My previous role covered creator research, partnership communication, product shipments and content delivery. The work required information to be coordinated across platforms and time zones while keeping each collaboration on schedule. A handover had to convey both the shipping stage and the publication date agreed with the creator.</p></div>
+<div class="event"><h3>Feelings</h3><p>When several partnerships were active at the same time, the main pressure came from scattered information, different response times and the need to check progress repeatedly. I wanted tools to reduce these time-consuming steps so I could focus more on partnership quality. The uncertainty I found hardest was deciding which questions could wait until the next working day.</p></div>
+<div class="event"><h3>Evaluation</h3><p>Progress summaries are useful when the source and last update are easy to check. I would assess an AI-assisted summary by whether colleagues can verify every status before acting on it. For example, “dispatched” and “delivered” have different implications for the publication schedule.</p></div>
+<div class="event"><h3>Analysis</h3><p>When a collaboration moved from outreach to fulfilment, the next person needed the confirmed deadline and the latest shipping status. Scattered records and inconsistent fields made that handover harder to follow. Even a clear summary needs to identify who can confirm a disputed status.</p></div>
+<div class="event"><h3>Conclusion</h3><p>I now judge a handover by whether a colleague can see the current status, the next action and who owns it without asking me for an update. I would also assess the process by how often a colleague needs to ask for clarification.</p></div>
+<div class="event"><h3>Action Plan</h3><p>I will begin with one repetitive, low-risk task, define its data fields and quality standards, then test an appropriate tool and record errors and human corrections. Alongside this, I will continue developing data analysis, cross-cultural communication and project-planning skills. After the pilot, I will ask a colleague taking over the work to identify the least clear field and revise the template.</p></div></div>
+<h3 class="subhead">External Change and Career Strategy</h3>
+<p>Three developments guide my career preparation.</p>
+<table><thead><tr><th scope="col">Potential Change</th><th scope="col">Impact on Work</th><th scope="col">How I Will Prepare</th></tr></thead>
+<tbody>
+<tr><td>Wider Adoption of AI</td><td>Data organisation, initial content production and routine reporting may become easier to automate</td><td>Strengthen information verification, strategic analysis and workflow design</td></tr>
+<tr><td>Greater Importance of Market Differences</td><td>Local culture, consumer preferences and market rules shape communication</td><td>Deepen cross-cultural communication, localisation judgement and market research</td></tr>
+<tr><td>Changes in Platforms and Talent Needs</td><td>Partnership channels, content formats and required skills continue to evolve</td><td>Remain adaptable, develop transferable skills and review career direction regularly</td></tr>
+</tbody>
+</table>
+<h3 class="subhead">Two-year Professional Development Plan</h3>
+<table><thead><tr><th scope="col">Timeline</th><th scope="col">Development Focus</th><th scope="col">Actions &amp; Intended Outcomes</th></tr></thead>
+<tbody>
+<tr><td>0–6 months</td><td>Build Digital Foundations</td><td>Strengthen AI literacy, information verification and the use of automation tools; develop a repeatable influencer research workflow.</td></tr>
+<tr><td>6–12 months</td><td>Apply Skills to Real Projects</td><td>Apply digital tools to influencer research, content localisation or market analysis, documenting quality checks and human review steps.</td></tr>
+<tr><td>12–18 months</td><td>Develop Strategic and Collaborative Skills</td><td>Strengthen market analysis, cross-cultural communication and cross-functional collaboration; explain clearly how data supports social media strategy decisions.</td></tr>
+<tr><td>18–24 months</td><td>Take on Project Planning</td><td>Plan and evaluate an end-to-end overseas social media project, balancing business outcomes, team workload and partnership quality.</td></tr>
+</tbody>
+</table>
+</section><section id="references">
+<div class="eyebrow">07 / REFERENCES</div>
+<h2>References</h2>
+<ul class="bibliography" lang="en">
+<li id="ref-gibbs">Gibbs, G. (1988). <i>Learning by doing: A guide to teaching and learning methods</i>. Further Education Unit, Oxford Polytechnic. <a href="https://radar.brookes.ac.uk/radar/file/a7e1f738-c0a2-47b5-8ab7-95b8973cdbf9/1/Learning%20by%20doing%20-%20Graham%20Gibbs.pdf" rel="noopener" target="_blank">https://radar.brookes.ac.uk/radar/file/a7e1f738-c0a2-47b5-8ab7-95b8973cdbf9/1/Learning%20by%20doing%20-%20Graham%20Gibbs.pdf</a></li>
+<li id="ref-lane">Lane, M., Williams, M., &amp; Broecke, S. (2023). <i>The impact of AI on the workplace: Main findings from the OECD AI surveys of employers and workers</i> (OECD Social, Employment and Migration Working Papers No. 288). OECD Publishing. <a href="https://doi.org/10.1787/ea0a0fe1-en" target="_blank" rel="noopener">https://doi.org/10.1787/ea0a0fe1-en</a></li>
+<li id="ref-milanez">Milanez, A. (2023). <i>The impact of AI on the workplace: Evidence from OECD case studies of AI implementation</i> (OECD Social, Employment and Migration Working Papers No. 289). OECD Publishing. <a href="https://doi.org/10.1787/2247ce58-en" rel="noopener" target="_blank">https://doi.org/10.1787/2247ce58-en</a></li>
+<li id="ref-molina">Molina, Ó., Caprile, M., Arasanz, J., Sanz de Miguel, P., &amp; Moral-Martín, D. (2024). <i>Worker participation and representation: The impact on risk prevention of AI worker management systems</i>. European Agency for Safety and Health at Work. <a href="https://doi.org/10.2802/7488542" rel="noopener" target="_blank">https://doi.org/10.2802/7488542</a></li>
+<li id="ref-who">World Health Organization. (2022). <i>WHO guidelines on mental health at work</i>. <a href="https://www.who.int/publications/i/item/9789240053052" rel="noopener" target="_blank">https://www.who.int/publications/i/item/9789240053052</a></li>
+</ul>
+<div class="ai-use-statement"><strong>AI Use Statement</strong><p>I completed the original research, reflection and reference checks and provided my own views and arguments to the generative AI tool. During revision, I used it to edit content, check language accuracy, refine the academic style, adjust formatting and prepare the webpages while preserving my arguments. I reviewed and revised all AI-generated or AI-modified material.</p></div></section>
+<footer class="footer">FENG GAN TOMMY</footer>
+
+<script>
+const navigation = document.querySelector('body > nav');
+const measureNavigation = () => document.documentElement.style.setProperty('--nav-height', navigation.offsetHeight + 'px');
+measureNavigation();
+new ResizeObserver(measureNavigation).observe(navigation);
+navigation.querySelectorAll('.navdropdown a').forEach(link => {
+  link.addEventListener('click', () => {
+    link.closest('details').open = false;
+    measureNavigation();
+  });
+});
+</script>
+</body></html>
